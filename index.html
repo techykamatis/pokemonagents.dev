@@ -80,11 +80,12 @@
 
   /* hero */
   .hero-grid { display:grid; grid-template-columns:minmax(0,1.05fr) minmax(0,1fr); gap:clamp(28px,5vw,66px); align-items:center; padding:clamp(44px,8vh,92px) 0 clamp(30px,5vw,56px); }
-  .hero h1 { font-family:var(--font-pixel); font-weight:400; color:var(--ink); font-size:clamp(26px,3.6vw,44px); line-height:1.5; letter-spacing:0; margin:0; }
+  .hero h1 { font-family:var(--font-pixel); font-weight:400; color:var(--ink); font-size:clamp(24px,2.5vw,34px); line-height:1.5; letter-spacing:0; margin:0; }
   .hero h1 em { font-style:normal; color:var(--accent); }
   .hero-lead { margin-top:clamp(22px,3vw,30px); max-width:46ch; font-size:var(--text-lead); line-height:1.5; color:var(--ink-2); }
   .hero-cta { display:flex; flex-wrap:wrap; gap:12px; margin-top:clamp(26px,3vw,34px); }
   .hero-meta { margin-top:18px; font-family:var(--font-mono); font-size:13px; letter-spacing:.02em; color:var(--ink-3); }
+  .hero-meta a { color:var(--ink-2); text-decoration:underline; text-underline-offset:3px; }
   .hero-media { display:flex; justify-content:center; align-items:center; }
 
   /* a handheld-style frame echoing the social cards */
@@ -225,7 +226,8 @@
   @media (max-width:820px) { .features { grid-template-columns:1fr; } }
   @media (max-width:768px) {
     .hero-grid { grid-template-columns:1fr; }
-    .hero-grid .hero-media { order:-1; }
+    /* words and buttons first: with the demo on top, the buttons fell below the first screen */
+    .hero-grid { padding-top:32px; }
     .nav .mast-link { display:none; }
   }
   @media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } }
@@ -264,13 +266,13 @@
         <h1>Your coding agents,<br>as <em>Pokémon</em>.</h1>
         <p class="hero-lead">See your AI coding agents as Pokémon living in a little pixel-art town. Each project gets its own Pokémon. Watch what your agents are doing, see when they need your help, and check their progress as you work.</p>
         <div class="hero-cta">
-          <a class="btn btn-primary" href="#start">Get started</a>
+          <a class="btn btn-primary" href="#start">Try it on your Mac</a>
           <a class="btn btn-ghost" href="https://github.com/techykamatis/pokemon-agents" target="_blank" rel="noopener">
             <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M12 2C6.48 2 2 6.58 2 12.25c0 4.53 2.87 8.37 6.84 9.73.5.1.68-.22.68-.49l-.01-1.9c-2.78.62-3.37-1.2-3.37-1.2-.46-1.18-1.11-1.5-1.11-1.5-.9-.63.07-.62.07-.62 1 .07 1.53 1.05 1.53 1.05.9 1.56 2.35 1.11 2.92.85.09-.66.35-1.11.63-1.37-2.22-.26-4.55-1.14-4.55-5.06 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.7 0 0 .84-.28 2.75 1.05a9.36 9.36 0 0 1 5 0c1.91-1.33 2.75-1.05 2.75-1.05.55 1.4.2 2.44.1 2.7.64.72 1.03 1.63 1.03 2.75 0 3.93-2.34 4.81-4.57 5.06.36.31.68.94.68 1.9l-.01 2.81c0 .27.18.6.69.49A10.02 10.02 0 0 0 22 12.25C22 6.58 17.52 2 12 2z"/></svg>
-            <span>View on GitHub</span>
+            <span>Star on GitHub</span>
           </a>
         </div>
-        <p class="hero-meta">Free and open source · Runs on your Mac</p>
+        <p class="hero-meta">Free and open source · Runs on your Mac · Made by <a href="https://vhenjoseph.com" target="_blank" rel="noopener">Vhen Joseph</a></p>
       </div>
       <div class="hero-media">
         <div class="device">
